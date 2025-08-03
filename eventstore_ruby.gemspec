@@ -18,7 +18,9 @@ Gem::Specification.new do |spec|
   spec.require_paths = ['lib']
 
   spec.add_dependency 'concurrent-ruby', '~> 1.2'
-  spec.add_dependency 'pg', '>= 1.4'
+  spec.add_dependency 'pg', '~> 1.4'
+  # Requires Ruby 3.0 or newer (tested on 3.2)
+  spec.required_ruby_version = '>= 3.0'
   spec.add_development_dependency 'minitest', '~> 5.18'
 
   spec.metadata['rubygems_mfa_required'] = 'true'
