@@ -16,7 +16,7 @@ It provides the same event-sourcing primitives, including:
 Add to your Gemfile:
 
 ```ruby
-gem 'eventstore_ruby', git: 'https://github.com/your_org/eventstore-ruby.git'
+gem 'eventstore_ruby', git: 'https://github.com/gazpachoteam/eventstore-ruby.git'
 # ⬆ until the gem is published to RubyGems
 ```
 
@@ -122,4 +122,4 @@ $ rake test   # runs Minitest suite (ports of all original Jest specs)
 
 ## License
 
-MIT © 2024 – originally by Ralf Westphal & Rico Fritzsche. Ruby port by YOUR NAME. 
+MIT © 2024 – originally by Ralf Westphal & Rico Fritzsche. Ruby port by Gazpacho Dev team (Manuel Ortega). 
