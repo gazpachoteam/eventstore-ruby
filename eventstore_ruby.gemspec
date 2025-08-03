@@ -8,7 +8,11 @@ Gem::Specification.new do |spec|
 
   spec.summary       = 'Ruby port of the @eventstore-typescript library.'
   spec.description   = 'A Ruby gem providing the same event-sourcing primitives and in-memory/Postgres stores as the @eventstore-typescript package.'
+  spec.homepage      = 'https://github.com/gazpachoteam/eventstore-ruby'
   spec.license       = 'MIT'
+
+  spec.metadata['source_code_uri'] = spec.homepage
+  spec.metadata['changelog_uri'] = spec.homepage + '/blob/main/CHANGELOG.md'
 
   spec.files         = Dir['lib/**/*.rb'] + %w[CHANGELOG.md README.md LICENSE]
   spec.require_paths = ['lib']
