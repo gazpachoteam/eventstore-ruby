@@ -1,8 +1,11 @@
+[![Gem Version](https://badge.fury.io/rb/eventstore_ruby.svg)](https://badge.fury.io/rb/eventstore_ruby)
+
 # EventStoreRuby
 
-A faithful Ruby port of the [@ricofritzsche/eventstore](https://www.npmjs.com/package/@ricofritzsche/eventstore) TypeScript library.
+A comprehensive TypeScript implementation of event sourcing with real-time event subscriptions and projections. 
+This system provides persistent event storage with automatic notification to subscribers for building responsive, event-sourced applications.
 
-It provides the same event-sourcing primitives, including:
+This library is based on the [@ricofritzsche/eventstore](https://www.npmjs.com/package/@ricofritzsche/eventstore) TypeScript library and it provides the same event-sourcing primitives, including:
 
 * **EventStore implementations**
   * `EventStoreRuby::MemoryEventStore` – fully in-memory (great in tests)
@@ -16,11 +19,10 @@ It provides the same event-sourcing primitives, including:
 Add to your Gemfile:
 
 ```ruby
-gem 'eventstore_ruby', git: 'https://github.com/gazpachoteam/eventstore-ruby.git'
-# ⬆ until the gem is published to RubyGems
+gem 'eventstore_ruby', '~> 0.1.1'
 ```
 
-or (once released):
+or:
 
 ```bash
 $ gem install eventstore_ruby
