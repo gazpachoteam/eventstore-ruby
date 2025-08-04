@@ -2,7 +2,7 @@
 
 # EventStoreRuby
 
-A comprehensive TypeScript implementation of event sourcing with real-time event subscriptions and projections. 
+A comprehensive Ruby implementation of event sourcing with real-time event subscriptions and projections. 
 This system provides persistent event storage with automatic notification to subscribers for building responsive, event-sourced applications.
 
 This library is based on the [@ricofritzsche/eventstore](https://www.npmjs.com/package/@ricofritzsche/eventstore) TypeScript library and it provides the same event-sourcing primitives, including:
